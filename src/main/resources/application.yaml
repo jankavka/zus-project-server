@@ -41,7 +41,7 @@ debug: false
 
 logging:
   level:
-    root: DEBUG
+    root: INFO
     com.zaxxer.hikari: INFO
   pattern:
     console: "%d{HH:mm:ss.SSS} %-5level %logger{36} - %msg%n"
